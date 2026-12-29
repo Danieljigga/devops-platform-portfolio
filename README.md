@@ -14,9 +14,8 @@ Then visit <http://localhost:8000>.
 
 ## Deploy to GitHub Pages
 
-1. In the repository, open **Settings → Pages**.
-2. Set the build and deployment source to **GitHub Actions**.
-3. Push to `main` or run the **Deploy portfolio to GitHub Pages** workflow manually.
+1. Push to `main` or run the **Deploy portfolio to GitHub Pages** workflow manually.
+2. The workflow enables Pages and publishes the repository root. If GitHub requires manual setup, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source.
 
 The workflow publishes the site from the repository root.
 
